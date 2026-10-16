@@ -13,14 +13,14 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 | Proje | Odak | Mevcut durum |
 | --- | --- | --- |
 | 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | SOUNDPEATS Air5 Pro için Windows kulaklık kontrolü | v1.6 yayımlandı; cihaz üzerinde doğrulandı |
-| 🌙 Lunoud | Özel geliştirme projesi | Private depo |
-| 🔄 Convert | macOS ve iPhone için cihaz üzerinde dosya dönüştürme | Deneme sürümleri mevcut |
-| 🎬 Kadrena | macOS, iPhone ve iPad için video düzenleme | Geliştirme derlemeleri |
-| 🎨 LumaStudio | macOS için katmanlı görsel düzenleme | Geliştirme derlemeleri |
-| 🎵 WAMP | Winamp'tan esinlenen yerel müzik oynatıcı | macOS derlemesi ve web sürümü |
-| 🐲 HyperDrive · Beast Core | Windows için dahili ve harici depolama hız testi | 1 GiB test; Windows geliştirme sürümü |
-| ☁️ Mac mini Personal Cloud | Kendi sunucumda depolama ve uzaktan dosya erişimi | Herkese açık kurulum rehberi ve betikler |
-| 💾 Harici macOS ve NVMe araştırması | Depolama, disk kutuları ve Mac uyumluluğu | Donanım araştırması |
+| 🌙 [Lunoud](https://github.com/ardacob/lunoud) | Özel geliştirme projesi | Private depo |
+| 🔄 [Convert](https://github.com/ardacob/convert-offline) | macOS ve iPhone için cihaz üzerinde dosya dönüştürme | Deneme sürümleri mevcut |
+| 🎬 [Kadrena](https://github.com/ardacob/kadrena) | macOS, iPhone ve iPad için video düzenleme | Geliştirme derlemeleri |
+| 🎨 [LumaStudio](https://github.com/ardacob/lumastudio) | macOS için katmanlı görsel düzenleme | Geliştirme derlemeleri |
+| 🎵 [WAMP](https://github.com/ardacob/wamp) | Winamp'tan esinlenen yerel müzik oynatıcı | macOS derlemesi ve web sürümü |
+| 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows için dahili ve harici depolama hız testi | 1 GiB test; Windows geliştirme sürümü |
+| ☁️ [Mac mini Personal Cloud](https://github.com/ardacob/mac-mini-personal-cloud) | Kendi sunucumda depolama ve uzaktan dosya erişimi | Herkese açık kurulum rehberi ve betikler |
+| 💾 [Harici macOS ve NVMe araştırması](#donanim-arastirmasi) | Depolama, disk kutuları ve Mac uyumluluğu | Donanım araştırması |
 
 ## 🎧 [Air5 Control](https://github.com/ardacob/air5-control) — Windows kulaklık kontrolü
 
@@ -179,6 +179,8 @@ NAStool'un kaynak projesi arşivlenmiştir; rehber bu bileşeni eski bir yazıl�
 
 [Depo ve Türkçe rehber](https://github.com/ardacob/mac-mini-personal-cloud) · [İngilizce rehber](https://github.com/ardacob/mac-mini-personal-cloud/blob/main/README_EN.md)
 
+<a id="donanim-arastirmasi"></a>
+
 ## 💾 Harici macOS ve NVMe — donanım araştırması
 
 Uygulamaların yanında **Mac mini** için pratik depolama kurulumlarını araştırıyorum. Buna **Crucial T500 NVMe SSD**, harici disk kutuları ve harici diskten macOS başlatma olasılığı da dahil.
@@ -229,14 +231,14 @@ I develop these projects with help from **Codex**, iterating on source code, int
 | Project | Focus | Current stage |
 | --- | --- | --- |
 | 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | Windows earbud control for SOUNDPEATS Air5 Pro | v1.6 released; verified on hardware |
-| 🌙 Lunoud | Private development project | Private repository |
-| 🔄 Convert | On-device file conversion for macOS and iPhone | Trial versions available |
-| 🎬 Kadrena | Video editing for macOS, iPhone, and iPad | Development builds |
-| 🎨 LumaStudio | Layer-based image editing for macOS | Development builds |
-| 🎵 WAMP | Winamp-inspired local music player | macOS build and web version |
-| 🐲 HyperDrive · Beast Core | Windows internal/external storage benchmark | 1 GiB test; Windows development build |
-| ☁️ Mac mini Personal Cloud | Self-hosted storage and remote file access | Public setup guide and scripts |
-| 💾 External macOS & NVMe research | Storage, enclosures, and Mac compatibility | Hardware research |
+| 🌙 [Lunoud](https://github.com/ardacob/lunoud) | Private development project | Private repository |
+| 🔄 [Convert](https://github.com/ardacob/convert-offline) | On-device file conversion for macOS and iPhone | Trial versions available |
+| 🎬 [Kadrena](https://github.com/ardacob/kadrena) | Video editing for macOS, iPhone, and iPad | Development builds |
+| 🎨 [LumaStudio](https://github.com/ardacob/lumastudio) | Layer-based image editing for macOS | Development builds |
+| 🎵 [WAMP](https://github.com/ardacob/wamp) | Winamp-inspired local music player | macOS build and web version |
+| 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows internal/external storage benchmark | 1 GiB test; Windows development build |
+| ☁️ [Mac mini Personal Cloud](https://github.com/ardacob/mac-mini-personal-cloud) | Self-hosted storage and remote file access | Public setup guide and scripts |
+| 💾 [External macOS & NVMe research](#hardware-research) | Storage, enclosures, and Mac compatibility | Hardware research |
 
 ## 🎧 [Air5 Control](https://github.com/ardacob/air5-control) — Windows earbud control
 
@@ -394,6 +396,8 @@ The repository includes Docker configuration examples, setup guides, and helper 
 NAStool is an archived upstream project, so the guide records it as a legacy component.
 
 [Repository & Turkish guide](https://github.com/ardacob/mac-mini-personal-cloud) · [English guide](https://github.com/ardacob/mac-mini-personal-cloud/blob/main/README_EN.md)
+
+<a id="hardware-research"></a>
 
 ## 💾 External macOS & NVMe — hardware research
 
