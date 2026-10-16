@@ -4,7 +4,7 @@
 
 # Merhaba, ben Arda 👋
 
-Pratik uygulamalar, yaratıcı araçlar ve kişisel bulut sistemleri geliştiriyorum. Çalışmalarım Apple ekosistemini, platformlar arası bulut geliştirmeyi, kendi sunucumda çalışan sistemleri ve donanım denemelerini kapsıyor.
+Pratik uygulamalar, yaratıcı araçlar ve kişisel bulut sistemleri geliştiriyorum. Çalışmalarım Apple ve Windows uygulamalarını, platformlar arası bulut geliştirmeyi, kendi sunucumda çalışan sistemleri ve donanım denemelerini kapsıyor.
 
 Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, derlemeleri, testleri ve dokümantasyonu adım adım iyileştiriyorum.
 
@@ -12,6 +12,7 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 
 | Proje | Odak | Mevcut durum |
 | --- | --- | --- |
+| 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | SOUNDPEATS Air5 Pro için Windows kulaklık kontrolü | v1.6 yayımlandı; cihaz üzerinde doğrulandı |
 | 🌙 Lunoud | Özel geliştirme projesi | Private depo |
 | 🔄 Convert | macOS ve iPhone için cihaz üzerinde dosya dönüştürme | Deneme sürümleri mevcut |
 | 🎬 Kadrena | macOS, iPhone ve iPad için video düzenleme | Geliştirme derlemeleri |
@@ -20,6 +21,28 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 | 🐲 HyperDrive · Beast Core | Windows için dahili ve harici depolama hız testi | 1 GiB test; Windows geliştirme sürümü |
 | ☁️ Mac mini Personal Cloud | Kendi sunucumda depolama ve uzaktan dosya erişimi | Herkese açık kurulum rehberi ve betikler |
 | 💾 Harici macOS ve NVMe araştırması | Depolama, disk kutuları ve Mac uyumluluğu | Donanım araştırması |
+
+## 🎧 [Air5 Control](https://github.com/ardacob/air5-control) — Windows kulaklık kontrolü
+
+**Air5 Control**, **SOUNDPEATS Air5 Pro** için geliştirdiğim taşınabilir bir **Windows sistem tepsisi uygulamasıdır**. **C#, WPF, Windows Forms ve WinRT BLE** kullanır.
+
+### Özellikler
+
+- ANC, şeffaflık ve Normal modunu pencereden veya sistem tepsisinden değiştirme.
+- Oyun modunu açma/kapatma ve değişikliği cihazdan tekrar sorgulayarak doğrulama.
+- Sol/sağ kulaklık ve cihaz bildiriyorsa şarj kutusu pil seviyeleri.
+- Windows ile otomatik başlatma ve doğrudan sistem tepsisinde açılma.
+- Kulaklık kapatılıp açıldığında önce Windows ses çıkışını bekleyen otomatik yeniden bağlantı.
+- Ses ve kontrol bağlantısını ayrı gösterme; yerel tanılama kayıtları.
+- EQ, adaptif EQ ve ana kazanç ayarlarına komut göndermeme.
+
+### Mevcut durum
+
+**v1.6 yayımlandı.** Kendi Air5 Pro'mda kutuya koyup çıkarma sonrası otomatik ses/kontrol bağlantısı, video sesi ve oyun modu doğrulandı. GitHub'daki Windows derleme ve otomatik testleri de geçti.
+
+**1.0–1.6 arasındaki sürümlerin** ayrıntıları ve eski kaynak içerikleri depoda korunuyor; çalıştırılabilir indirme yalnızca son sürüme ait. Başka kulaklık modelleri için uyumluluk veya oyun modu için belirli bir gecikme değeri vaat edilmiyor.
+
+[Kaynak kodu](https://github.com/ardacob/air5-control) · [Son sürümü indir](https://github.com/ardacob/air5-control/releases/latest) · [Tüm sürümlerin ayrıntıları](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
 ## 🌙 Lunoud
 
@@ -174,7 +197,7 @@ Bu, bir donanım araştırması çalışmasıdır. Bir disk kutusunun kağıt ü
 
 ## Teknolojiler ve ilgi alanları
 
-- 🪟 **Windows uygulamaları:** C#, WinForms, depolama performansı, özel çizilen arayüzler
+- 🪟 **Windows uygulamaları:** C#, WPF, WinForms, WinRT BLE, ses aygıtları, depolama performansı, özel çizilen arayüzler
 - 🍎 **Apple uygulamaları:** Swift, SwiftUI, macOS, iOS, Apple Silicon
 - ☁️ **Bulut ve kendi sunucumda barındırma:** Docker, Docker Compose, File Browser, Tailscale, uzaktan erişim mimarisi
 - 🎞️ **Dosyalar ve medya:** HEIC, PDF, FFmpeg, görsel katmanları, ses oynatma, video zaman çizelgeleri
@@ -197,7 +220,7 @@ Herkese açık depoların ve demoların bağlantıları ilgili bölümlerde bulu
 
 # Hi, I'm Arda 👋
 
-I build practical apps, creative tools, and personal cloud systems. My work spans the Apple ecosystem, cross-platform cloud development, self-hosting, and hardware experiments.
+I build practical apps, creative tools, and personal cloud systems. My work spans Apple and Windows applications, cross-platform cloud development, self-hosting, and hardware experiments.
 
 I develop these projects with help from **Codex**, iterating on source code, interfaces, builds, testing, and documentation.
 
@@ -205,6 +228,7 @@ I develop these projects with help from **Codex**, iterating on source code, int
 
 | Project | Focus | Current stage |
 | --- | --- | --- |
+| 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | Windows earbud control for SOUNDPEATS Air5 Pro | v1.6 released; verified on hardware |
 | 🌙 Lunoud | Private development project | Private repository |
 | 🔄 Convert | On-device file conversion for macOS and iPhone | Trial versions available |
 | 🎬 Kadrena | Video editing for macOS, iPhone, and iPad | Development builds |
@@ -213,6 +237,28 @@ I develop these projects with help from **Codex**, iterating on source code, int
 | 🐲 HyperDrive · Beast Core | Windows internal/external storage benchmark | 1 GiB test; Windows development build |
 | ☁️ Mac mini Personal Cloud | Self-hosted storage and remote file access | Public setup guide and scripts |
 | 💾 External macOS & NVMe research | Storage, enclosures, and Mac compatibility | Hardware research |
+
+## 🎧 [Air5 Control](https://github.com/ardacob/air5-control) — Windows earbud control
+
+**Air5 Control** is my portable **Windows notification-area app** for **SOUNDPEATS Air5 Pro**, built with **C#, WPF, Windows Forms, and WinRT BLE**.
+
+### Features
+
+- ANC, transparency, and normal mode from the window or tray.
+- Game-mode switching, verified by querying the earbuds again.
+- Left/right earbud and, when reported by the device, charging-case battery levels.
+- Per-user Windows startup and hidden launch to the tray.
+- Automatic reconnection that waits for Windows audio before opening BLE.
+- Separate audio/control status and local diagnostic logs.
+- No EQ, adaptive EQ, or master-gain commands.
+
+### Current status
+
+**v1.6 is released.** Automatic audio/control reconnection after a case power cycle, audible video playback, and game mode were verified on my Air5 Pro. The GitHub Windows build and automated checks also passed.
+
+Detailed notes and historical source snapshots cover **versions 1.0–1.6**; executable downloads are provided only for the latest release. Support for other earbud models or a specific game-mode latency is not promised.
+
+[Source code](https://github.com/ardacob/air5-control) · [Download latest](https://github.com/ardacob/air5-control/releases/latest) · [All version details](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
 ## 🌙 Lunoud
 
@@ -367,7 +413,7 @@ This is a hardware research track. A particular enclosure's compatibility on pap
 
 ## Technologies & interests
 
-- 🪟 **Windows apps:** C#, WinForms, storage performance, custom-drawn interfaces
+- 🪟 **Windows apps:** C#, WPF, WinForms, WinRT BLE, audio devices, storage performance, custom-drawn interfaces
 - 🍎 **Apple apps:** Swift, SwiftUI, macOS, iOS, Apple Silicon
 - ☁️ **Cloud & self-hosting:** Docker, Docker Compose, File Browser, Tailscale, remote-access architecture
 - 🎞️ **Files & media:** HEIC, PDF, FFmpeg, image layers, audio playback, video timelines
