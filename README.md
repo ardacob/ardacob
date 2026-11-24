@@ -13,11 +13,8 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 | Proje | Odak | Mevcut durum |
 | --- | --- | --- |
 | 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | SOUNDPEATS Air5 Pro için Windows kulaklık kontrolü | v1.6 yayımlandı; cihaz üzerinde doğrulandı |
-| 🌙 [Lunoud](https://github.com/ardacob/lunoud) | Özel geliştirme projesi | Private depo |
-| 🔄 [Convert](https://github.com/ardacob/convert-offline) | macOS ve iPhone için cihaz üzerinde dosya dönüştürme | Deneme sürümleri mevcut |
-| 🎬 [Kadrena](https://github.com/ardacob/kadrena) | macOS, iPhone ve iPad için video düzenleme | Geliştirme derlemeleri |
-| 🎨 [LumaStudio](https://github.com/ardacob/lumastudio) | macOS için katmanlı görsel düzenleme | Geliştirme derlemeleri |
-| 🎵 [WAMP](https://github.com/ardacob/wamp) | Winamp'tan esinlenen yerel müzik oynatıcı | macOS derlemesi ve web sürümü |
+| 🌙 [Lunoud Remote](https://lunoud.com/) | Lunoud ürünlerim | Güncel bilgiler: lunoud.com |
+| 🎨 [Lunoud Studio](https://lunoud.com/) | Lunoud ürünlerim | Güncel bilgiler: lunoud.com |
 | 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows için dahili ve harici depolama hız testi | 1 GiB test; Windows geliştirme sürümü |
 | ☁️ [Mac mini Personal Cloud](https://github.com/ardacob/mac-mini-personal-cloud) | Kendi sunucumda depolama ve uzaktan dosya erişimi | Herkese açık kurulum rehberi ve betikler |
 | 💾 [Harici macOS ve NVMe araştırması](#donanim-arastirmasi) | Depolama, disk kutuları ve Mac uyumluluğu | Donanım araştırması |
@@ -44,94 +41,13 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 
 [Kaynak kodu](https://github.com/ardacob/air5-control) · [Son sürümü indir](https://github.com/ardacob/air5-control/releases/latest) · [Tüm sürümlerin ayrıntıları](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
-## 🌙 Lunoud
+## 🌙 [Lunoud Remote](https://lunoud.com/)
 
-Lunoud, özel olarak geliştirilen bir projedir.
+Lunoud Remote, Lunoud ürünlerimden biridir. Güncel ürün bilgilerini [lunoud.com](https://lunoud.com/) üzerinden inceleyebilirsiniz.
 
-## 🔄 Convert — çevrimdışı dosya dönüştürme
+## 🎨 [Lunoud Studio](https://lunoud.com/)
 
-[Convert](https://github.com/ardacob/convert-offline), **Swift ve SwiftUI** ile geliştirdiğim bir **macOS ve iPhone** dosya dönüştürme uygulamasıdır. Dönüştürme, dosyalar bir dönüştürme sunucusuna yüklenmeden cihaz üzerinde yapılır.
-
-### Özellikler
-
-- Dosya seçme, hedef biçim önerileri, önizleme ve sonuçları kaydetme/paylaşma.
-- Görsel ve PDF dönüştürme.
-- İşletim sisteminin desteklediği çerçeveler ve kodeklerle belirli ses/video dönüşümleri.
-- iPhone'da Fotoğraflar veya Dosyalar üzerinden **HEIC → JPG** dahil toplu görsel dönüştürme.
-- Birden fazla dönüştürülmüş görseli birlikte paylaşma.
-- Saydamlığı ayarlanabilen Açık, Koyu ve Liquid Glass temaları.
-- Tema tercihleri ve uygulama bilgileri için ayrı bir Ayarlar ekranı.
-
-### Mevcut durum
-
-macOS ve iPhone için deneme sürümleri ve kaynak kodu mevcut. Başlangıçtaki daha geniş platform fikri, yerel Apple uygulamalarına dönüştü.
-
-Biçim kapsamı, giriş dosyasına ve sistem kodeklerine bağlıdır. MP3 çıktısı, birçok ofis/özel dosya biçimi ve Windows/Android uygulamaları mevcut yayımlanmış sürüme dahil değildir.
-
-[Kaynak kodu](https://github.com/ardacob/convert-offline) · [Sürümler](https://github.com/ardacob/convert-offline/releases) · [Biçim kapsamı](https://github.com/ardacob/convert-offline/blob/main/FORMAT_SCOPE.md)
-
-## 🎬 [Kadrena](https://github.com/ardacob/kadrena) — video düzenleme
-
-**Kadrena**, CapCut ve Clipchamp gibi kolay kullanılan zaman çizelgesi tabanlı editörlerden esinlenerek geliştirdiğim **macOS, iPhone ve iPad** video düzenleme projesidir.
-
-Amacım günlük düzenlemeleri kolaylaştırmak: yerel video ve sesleri içe aktarmak, klipleri sıralamak, kesmek, müzik eklemek ve sonucu dışa aktarmak.
-
-### Geliştirilen özellikler
-
-- Yerel dosyalardan video ve ses içe aktarma.
-- Zaman çizelgesinde düzenleme, klip taşıma, kırpma ve bölme.
-- Müzik/ses izleri ve soldurma kontrolleri.
-- En-boy oranı seçimi.
-- Tam ekran önizleme.
-- Proje kaydetme.
-- **MP4, MOV ve M4V** dışa aktarma.
-- iPhone ve iPad için dokunmatik kullanıma uygun zaman çizelgesi.
-
-### Mevcut durum
-
-macOS ve mobil geliştirme derlemeleri hazırlandı. iPhone sürümü fiziksel bir cihaza kurulup başlatıldı.
-
-Daha geniş biçim desteği bir geliştirme hedefi olmaya devam ediyor; mevcut proje her video biçiminde çıktı verme sözü sunmuyor.
-
-## 🎨 [LumaStudio](https://github.com/ardacob/lumastudio) — katmanlı görsel düzenleme
-
-**LumaStudio**, Photoshop'un katmanlı çalışma mantığından ve yumuşak, Apple tarzı bir arayüzden esinlenerek geliştirdiğim **macOS** görsel düzenleyicisidir.
-
-### Geliştirilen özellikler
-
-- Boş tuval oluşturma.
-- Görsel, metin, şekil ve fırça katmanları ekleme.
-- Katmanları taşıma, sıralama, gizleme, çoğaltma ve silme.
-- Katman opaklığını ayarlama.
-- Düzenlenebilir **`.luma` projelerini** kaydetme ve yeniden açma.
-- Birleştirilmiş görseli dışa aktarma.
-- Sistem, Açık ve Koyu görünüm ayarları.
-- Kalıcı varsayılan çıktı biçimi ve kalite tercihleri.
-
-### Mevcut durum
-
-**Apple Silicon ve Intel Mac'ler** için geliştirme derlemeleri hazırlandı. Geliştirme sırasında katmanları kaydetme/yeniden açma ve birleştirilmiş görseli dışa aktarma doğrulandı.
-
-Tam Photoshop uyumluluğu henüz mevcut özellikler arasında değil. Maskeler, gelişmiş seçim araçları ve katmanlı PSD alışverişi gelecekteki çalışmalar arasında; mevcut PSD çıktısı düzleştirilmiş görsel üretir.
-
-## 🎵 [WAMP](https://github.com/ardacob/wamp) — klasik müzik oynatıcı
-
-**WAMP**, hem macOS uygulaması hem de tarayıcı sürümü bulunan, **Winamp'tan esinlenen müzik oynatıcım**.
-
-### Geliştirilen özellikler
-
-- Klasik koyu metalik arayüz ve yeşil ekran.
-- Çalma listesi ve tanıdık oynatma kontrolleri.
-- Yerel ses dosyası seçme.
-- Web çalma listesine sürükleyip bırakma.
-- Kişisel ses dosyalarını bir sunucuya yüklemeden oynatma.
-- Web uygulamasının yanında çevrimdışı HTML sürümü.
-
-### Mevcut durum
-
-macOS derlemesi **Apple Silicon ve Intel Mac'ler** için hazırlandı; dosya seçme ve oynatma macOS'ta test edildi. Web sürümü de mevcut.
-
-[Web oynatıcıyı aç](https://wamp-klasik-mp3-calar.sykenix.chatgpt.site)
+Lunoud Studio, Lunoud ürünlerimden biridir. Güncel ürün bilgilerini [lunoud.com](https://lunoud.com/) üzerinden inceleyebilirsiniz.
 
 ## 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) — depolama hız testi
 
@@ -231,11 +147,8 @@ I develop these projects with help from **Codex**, iterating on source code, int
 | Project | Focus | Current stage |
 | --- | --- | --- |
 | 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | Windows earbud control for SOUNDPEATS Air5 Pro | v1.6 released; verified on hardware |
-| 🌙 [Lunoud](https://github.com/ardacob/lunoud) | Private development project | Private repository |
-| 🔄 [Convert](https://github.com/ardacob/convert-offline) | On-device file conversion for macOS and iPhone | Trial versions available |
-| 🎬 [Kadrena](https://github.com/ardacob/kadrena) | Video editing for macOS, iPhone, and iPad | Development builds |
-| 🎨 [LumaStudio](https://github.com/ardacob/lumastudio) | Layer-based image editing for macOS | Development builds |
-| 🎵 [WAMP](https://github.com/ardacob/wamp) | Winamp-inspired local music player | macOS build and web version |
+| 🌙 [Lunoud Remote](https://lunoud.com/) | My Lunoud products | Latest information: lunoud.com |
+| 🎨 [Lunoud Studio](https://lunoud.com/) | My Lunoud products | Latest information: lunoud.com |
 | 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows internal/external storage benchmark | 1 GiB test; Windows development build |
 | ☁️ [Mac mini Personal Cloud](https://github.com/ardacob/mac-mini-personal-cloud) | Self-hosted storage and remote file access | Public setup guide and scripts |
 | 💾 [External macOS & NVMe research](#hardware-research) | Storage, enclosures, and Mac compatibility | Hardware research |
@@ -262,94 +175,13 @@ Detailed notes and historical source snapshots cover **versions 1.0–1.6**; exe
 
 [Source code](https://github.com/ardacob/air5-control) · [Download latest](https://github.com/ardacob/air5-control/releases/latest) · [All version details](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
-## 🌙 Lunoud
+## 🌙 [Lunoud Remote](https://lunoud.com/)
 
-Lunoud is a private development project.
+Lunoud Remote is one of my Lunoud products. Visit [lunoud.com](https://lunoud.com/) for current product information.
 
-## 🔄 Convert — offline file conversion
+## 🎨 [Lunoud Studio](https://lunoud.com/)
 
-[Convert](https://github.com/ardacob/convert-offline) is a **macOS and iPhone** file converter built with **Swift and SwiftUI**. Conversion happens on the device, without uploading files to a conversion server.
-
-### Features
-
-- File selection, suggested target formats, previews, and saving/sharing results.
-- Image and PDF conversion.
-- Selected audio/video conversions using the operating system's supported frameworks and codecs.
-- Batch image conversion on iPhone from Photos or Files, including **HEIC → JPG**.
-- Sharing multiple converted images together.
-- Light, dark, and Liquid Glass themes, with adjustable transparency.
-- A separate settings screen for theme preferences and app information.
-
-### Current status
-
-Trial versions and source code are available for macOS and iPhone. The original wider platform idea has evolved into native Apple applications.
-
-Format coverage depends on the input and system codecs. MP3 output, many office/specialized formats, and Windows/Android applications are not included in the current published version.
-
-[Source code](https://github.com/ardacob/convert-offline) · [Releases](https://github.com/ardacob/convert-offline/releases) · [Format scope](https://github.com/ardacob/convert-offline/blob/main/FORMAT_SCOPE.md)
-
-## 🎬 [Kadrena](https://github.com/ardacob/kadrena) — video editing
-
-**Kadrena** is my video editing project for **macOS, iPhone, and iPad**, inspired by approachable timeline-based editors such as CapCut and Clipchamp.
-
-The goal is to make everyday editing straightforward: bring in local video and audio, arrange clips, cut them, add music, and export the result.
-
-### Features developed
-
-- Video and audio import from local files.
-- Timeline editing, clip movement, trimming, and splitting.
-- Music/audio tracks and fade controls.
-- Aspect-ratio selection.
-- Full-screen previews.
-- Project saving.
-- **MP4, MOV, and M4V** export.
-- A touch-oriented timeline for iPhone and iPad.
-
-### Current status
-
-macOS and mobile development builds have been prepared. The iPhone version was installed and launched on a physical device.
-
-Broader format support remains a development goal; the current project does not promise export to every video format.
-
-## 🎨 [LumaStudio](https://github.com/ardacob/lumastudio) — layer-based image editing
-
-**LumaStudio** is my **macOS** image editor, inspired by Photoshop's layered workflow and a soft, Apple-style interface.
-
-### Features developed
-
-- Creating a blank canvas.
-- Adding image, text, shape, and brush layers.
-- Moving, reordering, hiding, duplicating, and deleting layers.
-- Adjusting layer opacity.
-- Saving and reopening editable **`.luma` projects**.
-- Exporting the combined image.
-- System, light, and dark appearance settings.
-- Persistent default export format and quality preferences.
-
-### Current status
-
-Development builds have been prepared for **Apple Silicon and Intel Macs**. Layer save/reopen and combined-image export were verified during development.
-
-Full Photoshop compatibility is still outside the current feature set. Masks, advanced selection tools, and layered PSD interchange remain future work; current PSD export produces a flattened image.
-
-## 🎵 [WAMP](https://github.com/ardacob/wamp) — classic music player
-
-**WAMP** is my **Winamp-inspired music player**, with both a macOS application and a browser version.
-
-### Features developed
-
-- A classic dark metallic interface and green display.
-- A playlist and familiar playback controls.
-- Local audio file selection.
-- Drag-and-drop files into the web playlist.
-- Playback without uploading personal audio files to a server.
-- An offline HTML version alongside the web application.
-
-### Current status
-
-The macOS build was prepared for **Apple Silicon and Intel Macs**, and file selection/playback were tested on macOS. A web version is also available.
-
-[Open the web player](https://wamp-klasik-mp3-calar.sykenix.chatgpt.site)
+Lunoud Studio is one of my Lunoud products. Visit [lunoud.com](https://lunoud.com/) for current product information.
 
 ## 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) — storage benchmark
 
