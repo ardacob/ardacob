@@ -13,8 +13,8 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 | Proje | Odak | Mevcut durum |
 | --- | --- | --- |
 | 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | SOUNDPEATS Air5 Pro için Windows kulaklık kontrolü | v1.6 yayımlandı; cihaz üzerinde doğrulandı |
-| 🌙 [Lunoud Remote](https://lunoud.com/) | Lunoud ürünlerim | Güncel bilgiler: lunoud.com |
-| 🎨 [Lunoud Studio](https://lunoud.com/) | Lunoud ürünlerim | Güncel bilgiler: lunoud.com |
+| 🌙 [Lunoud Remote](https://lunoud.com/remote) | Mac’ler arasında ekran paylaşımı ve uzaktan kontrol | Apple Silicon · macOS 14+ |
+| 🎨 [Lunoud Studio](https://lunoud.com/studio) | Video, görsel, ses, PDF ve dosya dönüştürme | Windows 10/11 x64 · 5 günlük deneme |
 | 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows için dahili ve harici depolama hız testi | 1 GiB test; Windows geliştirme sürümü |
 | ☁️ [Mac mini Personal Cloud](https://github.com/ardacob/mac-mini-personal-cloud) | Kendi sunucumda depolama ve uzaktan dosya erişimi | Herkese açık kurulum rehberi ve betikler |
 | 💾 [Harici macOS ve NVMe araştırması](#donanim-arastirmasi) | Depolama, disk kutuları ve Mac uyumluluğu | Donanım araştırması |
@@ -41,13 +41,32 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 
 [Kaynak kodu](https://github.com/ardacob/air5-control) · [Son sürümü indir](https://github.com/ardacob/air5-control/releases/latest) · [Tüm sürümlerin ayrıntıları](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
-## 🌙 [Lunoud Remote](https://lunoud.com/)
+## 🌙 [Lunoud Remote](https://lunoud.com/remote) — Mac’e uzaktan erişim
 
-Lunoud Remote, Lunoud ürünlerimden biridir. Güncel ürün bilgilerini [lunoud.com](https://lunoud.com/) üzerinden inceleyebilirsiniz.
+Lunoud Remote, bir Mac’in ekranını başka bir Mac’ten görüntülemek ve izin verildiğinde kontrol etmek için geliştirdiğim macOS uygulamasıdır.
 
-## 🎨 [Lunoud Studio](https://lunoud.com/)
+- **Şifreli ekran paylaşımı.** Aynı yerel ağdaki eşleştirilmiş Mac’ler arasında ekranı görüntüleyebilirsiniz.
+- **Klavye ve fareyle kontrol.** Paylaşımı başlatan Mac izin verdiğinde diğer Mac’ten etkileşim kurabilirsiniz.
+- **Ekran seçimi.** Birden fazla monitör bağlıysa hangisinin paylaşılacağını belirleyebilirsiniz.
+- **Bağlantı koduyla eşleştirme.** İlk bağlantıda kodu kullanabilir, sonraki bağlantılarda kayıtlı Mac’i seçebilirsiniz.
 
-Lunoud Studio, Lunoud ürünlerimden biridir. Güncel ürün bilgilerini [lunoud.com](https://lunoud.com/) üzerinden inceleyebilirsiniz.
+Uygulamanın iki Mac’te de kurulu olması gerekir. Her iki Mac için **Apple Silicon ve macOS 14 veya üzeri** gerekir. İnternet üzerinden bağlantı için hizmetin yapılandırılması ve Mac’in etkinleştirilmesi gerekir.
+
+[Remote ürün sayfası](https://lunoud.com/remote)
+
+## 🎨 [Lunoud Studio](https://lunoud.com/studio) — Windows üretim araçları
+
+Lunoud Studio, medya düzenleme ve günlük iş araçlarını tek bir Windows uygulamasında bir araya getirir.
+
+- **Video.** Zaman çizelgesinde klipleri kesip sıralayabilir, geçişler, anahtar kareler ve proxy önizlemeleri kullanabilirsiniz.
+- **Görsel.** Katman ve maskelerle düzenleme yapabilir, arka planı cihazda kaldırabilir ve metin ile ayar katmanlarını içeren PSD dosyaları dışa aktarabilirsiniz.
+- **Ses.** Birden fazla izi kesip birleştirebilir ve miksleyebilirsiniz. Mikrofon kaydı alabilir, videodan ses çıkarabilir, parazit ve uğultuyu azaltabilirsiniz.
+- **Dosya dönüştürme ve PDF.** Dosyanıza uygun çıktı biçimlerini karşılaştırabilir, PDF’leri birleştirip bölebilir, sayfaları yeniden sıralayabilir ve görsellerden PDF oluşturabilirsiniz.
+- **Günlük araçlar.** İşlemci, bellek, GPU ve depolama ölçümlerini izleyebilir, haber akışınızı seçtiğiniz yayıncılarla oluşturabilir ve takvime saatli notlar ekleyebilirsiniz.
+
+**Windows 10 ve 11 x64** için taşınabilir EXE olarak sunulur. Ücretsiz deneme ilk açılışta başlar ve beş gün sürer. İlk doğrulama internet gerektirir. Deneme süresi içinde, son başarılı doğrulamadan sonra 24 saate kadar çevrimdışı kullanılabilir. Deneme sonrasında sistem takibi, haberler, notlar ve takvim erişilebilir kalır. Video, görsel ve ses editörleri ile dönüştürme ve PDF araçları için abonelik erişimi gerekir. Ürün sayfasında aboneliğin yakında açılacağı belirtiliyor.
+
+[Studio ürün sayfası ve deneme sürümü](https://lunoud.com/studio)
 
 ## 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) — depolama hız testi
 
@@ -147,8 +166,8 @@ I develop these projects with help from **Codex**, iterating on source code, int
 | Project | Focus | Current stage |
 | --- | --- | --- |
 | 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | Windows earbud control for SOUNDPEATS Air5 Pro | v1.6 released; verified on hardware |
-| 🌙 [Lunoud Remote](https://lunoud.com/) | My Lunoud products | Latest information: lunoud.com |
-| 🎨 [Lunoud Studio](https://lunoud.com/) | My Lunoud products | Latest information: lunoud.com |
+| 🌙 [Lunoud Remote](https://lunoud.com/remote) | Mac-to-Mac screen sharing and remote control | Apple Silicon · macOS 14+ |
+| 🎨 [Lunoud Studio](https://lunoud.com/studio) | Video, image, audio, PDF, and file conversion tools | Windows 10/11 x64 · 5-day trial |
 | 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows internal/external storage benchmark | 1 GiB test; Windows development build |
 | ☁️ [Mac mini Personal Cloud](https://github.com/ardacob/mac-mini-personal-cloud) | Self-hosted storage and remote file access | Public setup guide and scripts |
 | 💾 [External macOS & NVMe research](#hardware-research) | Storage, enclosures, and Mac compatibility | Hardware research |
@@ -175,13 +194,32 @@ Detailed notes and historical source snapshots cover **versions 1.0–1.6**; exe
 
 [Source code](https://github.com/ardacob/air5-control) · [Download latest](https://github.com/ardacob/air5-control/releases/latest) · [All version details](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
-## 🌙 [Lunoud Remote](https://lunoud.com/)
+## 🌙 [Lunoud Remote](https://lunoud.com/remote) — remote access for Mac
 
-Lunoud Remote is one of my Lunoud products. Visit [lunoud.com](https://lunoud.com/) for current product information.
+Lunoud Remote is a macOS app I built for viewing one Mac’s screen from another Mac and controlling it with permission.
 
-## 🎨 [Lunoud Studio](https://lunoud.com/)
+- **Encrypted screen sharing.** View the screen of a paired Mac on the same local network.
+- **Keyboard and mouse control.** Interact with the host Mac when it grants control.
+- **Display selection.** Choose the monitor to share when the host has more than one display connected.
+- **Code pairing.** Connect with a code the first time, then select the saved Mac on later connections.
 
-Lunoud Studio is one of my Lunoud products. Visit [lunoud.com](https://lunoud.com/) for current product information.
+Both Macs need the app, **Apple Silicon, and macOS 14 or later**. Connecting over the internet requires service configuration and Mac activation.
+
+[Remote product page](https://lunoud.com/remote)
+
+## 🎨 [Lunoud Studio](https://lunoud.com/studio) — creative tools for Windows
+
+Lunoud Studio combines media editors and everyday tools in a single Windows workspace.
+
+- **Video.** Trim and arrange timeline clips, add transitions and keyframes, and use proxy previews.
+- **Images.** Edit with layers and masks, remove backgrounds on the device, and export PSD files with editable text and adjustment layers.
+- **Audio.** Cut, join, and mix multiple tracks. Record from a microphone, extract audio from video, and reduce noise and hum.
+- **File conversion and PDFs.** Compare output formats for your files, merge or split PDFs, reorder pages, and make PDFs from images.
+- **Everyday tools.** Track CPU, memory, GPU, and storage, build a news feed from selected publishers, and add notes and times to calendar dates.
+
+Studio is distributed as a portable EXE for **Windows 10 and 11 x64**. The five-day free trial starts on first launch. Initial verification requires internet access. During the trial, the app can work offline for up to 24 hours after its last successful verification. System monitoring, news, notes, and the calendar remain available after the trial. Continued access to the video, image, and audio editors, file conversion, and PDF tools requires a subscription. The product page lists subscriptions as coming soon.
+
+[Studio product page and trial download](https://lunoud.com/studio)
 
 ## 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) — storage benchmark
 
