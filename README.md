@@ -12,7 +12,7 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 
 | Proje | Odak | Mevcut durum |
 | --- | --- | --- |
-| 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | SOUNDPEATS Air5 Pro için Windows kulaklık kontrolü | v1.6 yayımlandı; cihaz üzerinde doğrulandı |
+| 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | SOUNDPEATS Air5 Pro için Windows kulaklık kontrolü | v2.0.1 yayımlandı ve cihazda doğrulandı |
 | 🌙 [Lunoud Remote](https://lunoud.com/remote) | Mac’ler arasında ekran paylaşımı ve uzaktan kontrol | Apple Silicon · macOS 14+ |
 | 🎨 [Lunoud Studio](https://lunoud.com/studio) | Video, görsel, ses, PDF ve dosya dönüştürme | Windows 10/11 x64 · 5 günlük deneme |
 | 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows için dahili ve harici depolama hız testi | 1 GiB test; Windows geliştirme sürümü |
@@ -35,9 +35,9 @@ Bu projeleri **Codex** desteğiyle geliştiriyor; kaynak kodunu, arayüzleri, de
 
 ### Mevcut durum
 
-**v1.6 yayımlandı.** Kendi Air5 Pro'mda kutuya koyup çıkarma sonrası otomatik ses/kontrol bağlantısı, video sesi ve oyun modu doğrulandı. GitHub'daki Windows derleme ve otomatik testleri de geçti.
+**v2.0.1 yayımlandı.** Yeni arayüz açık ve koyu temayı destekliyor. Kulaklık eski modu bildirdiğinde uygulama komutu tekrar göndermeden durumu yeniden sorguluyor. Kendi Air5 Pro’mda üç dinleme modunu, oyun modunu, pil göstergelerini ve ses çıkışını doğruladım. Pakette çevrimdışı demo da var.
 
-**1.0–1.6 arasındaki sürümlerin** ayrıntıları ve eski kaynak içerikleri depoda korunuyor; çalıştırılabilir indirme yalnızca son sürüme ait. Başka kulaklık modelleri için uyumluluk veya oyun modu için belirli bir gecikme değeri vaat edilmiyor.
+**1.0–2.0.1 arasındaki sürümlerin** ayrıntıları ve kaynakları depoda korunuyor. Yalnızca son sürüm için Windows paketi sunuluyor. Başka kulaklık modelleri için uyumluluk veya oyun modu için belirli bir gecikme değeri vaat edilmiyor.
 
 [Kaynak kodu](https://github.com/ardacob/air5-control) · [Son sürümü indir](https://github.com/ardacob/air5-control/releases/latest) · [Tüm sürümlerin ayrıntıları](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
@@ -165,7 +165,7 @@ I develop these projects with help from **Codex**, iterating on source code, int
 
 | Project | Focus | Current stage |
 | --- | --- | --- |
-| 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | Windows earbud control for SOUNDPEATS Air5 Pro | v1.6 released; verified on hardware |
+| 🎧 [Air5 Control](https://github.com/ardacob/air5-control) | Windows earbud control for SOUNDPEATS Air5 Pro | v2.0.1 released and verified on hardware |
 | 🌙 [Lunoud Remote](https://lunoud.com/remote) | Mac-to-Mac screen sharing and remote control | Apple Silicon · macOS 14+ |
 | 🎨 [Lunoud Studio](https://lunoud.com/studio) | Video, image, audio, PDF, and file conversion tools | Windows 10/11 x64 · 5-day trial |
 | 🐲 [HyperDrive · Beast Core](https://github.com/ardacob/hyperdrive-beast-core) | Windows internal/external storage benchmark | 1 GiB test; Windows development build |
@@ -188,9 +188,9 @@ I develop these projects with help from **Codex**, iterating on source code, int
 
 ### Current status
 
-**v1.6 is released.** Automatic audio/control reconnection after a case power cycle, audible video playback, and game mode were verified on my Air5 Pro. The GitHub Windows build and automated checks also passed.
+**v2.0.1 is available.** The redesigned app includes light and dark themes and an offline demo. It rechecks delayed replies without repeating the mode change. I verified all three listening modes, game mode, battery readings and audible playback on my Air5 Pro.
 
-Detailed notes and historical source snapshots cover **versions 1.0–1.6**; executable downloads are provided only for the latest release. Support for other earbud models or a specific game-mode latency is not promised.
+Detailed notes and historical source snapshots cover **versions 1.0–2.0.1**. Only the latest release has a Windows package. Support for other earbud models or a specific game-mode latency is not promised.
 
 [Source code](https://github.com/ardacob/air5-control) · [Download latest](https://github.com/ardacob/air5-control/releases/latest) · [All version details](https://github.com/ardacob/air5-control/blob/main/docs/RELEASE-HISTORY.md)
 
